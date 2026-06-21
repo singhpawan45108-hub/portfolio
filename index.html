@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Pawan Kumar Singh | Portfolio</title>
+    <meta name="title" content="Pawan Kumar Singh | Computer Science Student & Developer">
+    <meta name="description" content="Personal portfolio of Pawan Kumar Singh, a Computer Science student at MIT World Peace University, Pune. Full Stack Developer, Machine Learning enthusiast, and Cloud practitioner.">
+    <meta name="keywords" content="Pawan Kumar Singh, Portfolio, MIT-WPU, Computer Science, Developer, Machine Learning, Python, C++, AWS, Full Stack, Software Engineer">
+    <meta name="author" content="Pawan Kumar Singh">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pawansingh.dev/">
+    <meta property="og:title" content="Pawan Kumar Singh | Portfolio">
+    <meta property="og:description" content="Personal portfolio of Pawan Kumar Singh, Computer Science student at MIT-WPU. Full Stack Developer & Machine Learning enthusiast. Check out my projects and skills!">
+    <meta property="og:image" content="https://pawansingh.dev/assets/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Pawan Kumar Singh | Portfolio">
+    <meta property="twitter:description" content="Personal portfolio of Pawan Kumar Singh, Computer Science student at MIT-WPU. Full Stack Developer & Machine Learning enthusiast. Check out my projects and skills!">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Header / Sticky Navigation -->
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span>Pawan</span><span class="dot">.</span>
+            </a>
+            
+            <!-- Mobile Navigation Toggle -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link btn-nav">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="welcome-tag">Welcome to my space</span>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Pawan Kumar Singh</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    <span id="typing-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    Passionate about software development, machine learning, cloud computing, and building impactful digital products.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" id="hero-btn-projects">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Contact Me</a>
+                    <a href="resume.pdf" download class="btn btn-outline" id="hero-btn-resume">
+                        <i class="fa-solid fa-download"></i> Resume
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glowing-orb"></div>
+                <div class="visual-card-wrapper">
+                    <!-- Glassmorphism Visual card displaying dynamic status -->
+                    <div class="visual-card">
+                        <div class="card-header">
+                            <span class="status-dot pulsing"></span>
+                            <span class="status-text">Available for Opportunities</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="code-line"><span class="keyword">const</span> <span class="variable">developer</span> = {</div>
+                            <div class="code-line indent"><span class="property">name</span>: <span class="string">'Pawan Kumar Singh'</span>,</div>
+                            <div class="code-line indent"><span class="property">education</span>: <span class="string">'B.Tech CSE @ MIT-WPU'</span>,</div>
+                            <div class="code-line indent"><span class="property">skills</span>: [<span class="string">'C++'</span>, <span class="string">'Python'</span>, <span class="string">'AWS'</span>, <span class="string">'ML'</span>],</div>
+                            <div class="code-line indent"><span class="property">curiosity</span>: <span class="keyword">infinity</span></div>
+                            <div class="code-line">};</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about" aria-label="Scroll down to About section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">01. Get To Know Me</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image-wrapper scroll-reveal">
+                    <div class="about-image-card">
+                        <img src="assets/profile.jpg" alt="Pawan Kumar Singh Profile Photo">
+                    </div>
+                </div>
+                <div class="about-info scroll-reveal">
+                    <h3>B.Tech Computer Science Student</h3>
+                    <p class="highlight-text">MIT World Peace University, Pune (2023 &ndash; 2027)</p>
+                    <p>
+                        I am currently pursuing my Bachelor of Technology in Computer Science, where I have built a strong academic foundation in algorithms, system design, and software engineering. I am deeply interested in <strong>Software Development</strong>, <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Cloud Computing</strong>, and <strong>Data Science</strong>.
+                    </p>
+                    <p>
+                        With a strong problem-solving mindset and a passion for continuous learning, I enjoy transforming complex problems into elegant, scalable software solutions. Whether designing machine learning models, managing cloud deployments, or crafting clean user interfaces, I always strive for efficiency and design excellence.
+                    </p>
+                    <div class="interest-tags">
+                        <span class="interest-tag"><i class="fa-solid fa-code"></i> Software Development</span>
+                        <span class="interest-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+                        <span class="interest-tag"><i class="fa-solid fa-cloud"></i> Cloud Computing</span>
+                        <span class="interest-tag"><i class="fa-solid fa-database"></i> Data Science</span>
+                    </div>
+                </div>
+                
+                <div class="about-stats scroll-reveal">
+                    <div class="stat-card">
+                        <span class="stat-icon"><i class="fa-solid fa-star"></i></span>
+                        <div class="stat-num">5 ★</div>
+                        <div class="stat-label">C++ on HackerRank</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                        <div class="stat-num">Solved</div>
+                        <div class="stat-label">LeetCode Problems</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon"><i class="fa-solid fa-certificate"></i></span>
+                        <div class="stat-num">Certified</div>
+                        <div class="stat-label">DSA & Cloud Foundations</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">02. Core Expertise</span>
+                <h2 class="section-title">My Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Programming Card -->
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-terminal"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">C++</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Python</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Java</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">SQL</span> <span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Web Development Card -->
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <h3>Web Dev</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">HTML</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">CSS</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Flask (Python)</span> <span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cloud & DevOps Card -->
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-cloud"></i>
+                            <h3>Cloud & DevOps</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">AWS EC2</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">AWS S3</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">AWS IAM</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Linux Commands</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Git & GitHub</span> <span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Machine Learning Card -->
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>Machine Learning</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Machine Learning</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Deep Learning</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">LSTM Networks</span> <span class="skill-dot"></span></li>
+                            <li><span class="skill-name">Data Analysis</span> <span class="skill-dot"></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tools & Others Card -->
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-card-inner">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <h3>Tools & Systems</h3>
+                        </div>
+                        <ul class="skill-list flex-cols">
+                            <li><span class="skill-name">VS Code</span></li>
+                            <li><span class="skill-name">Jupyter Notebook</span></li>
+                            <li><span class="skill-name">Tableau</span></li>
+                            <li><span class="skill-name">Google Analytics</span></li>
+                            <li><span class="skill-name">SEO Best Practices</span></li>
+                            <li><span class="skill-name">GitHub</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">03. Selected Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card scroll-reveal" id="project-lstm">
+                    <div class="project-inner">
+                        <div class="project-tags">
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">LSTM</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <h3>Stock Market Prediction</h3>
+                        </div>
+                        <p class="project-description">
+                            Built an LSTM-based deep neural network for stock price forecasting. Handled large-scale historical price dataset preprocessing, sliding-window feature engineering, and model evaluation metrics (RMSE/MAPE).
+                        </p>
+                        <div class="project-footer">
+                            <span class="tech-badge">TensorFlow</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">Matplotlib</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card scroll-reveal" id="project-goods-ml">
+                    <div class="project-inner">
+                        <div class="project-tags">
+                            <span class="tag">Flask</span>
+                            <span class="tag">Machine Learning</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                            <h3>Transport of Goods ML App</h3>
+                        </div>
+                        <p class="project-description">
+                            Flask-based logistics platform integrating an ML recommendation system for matching loads and transit routes. Optimizes dispatch allocations, reduces dry run mileages, and coordinates courier networks.
+                        </p>
+                        <div class="project-footer">
+                            <span class="tech-badge">Scikit-Learn</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card scroll-reveal" id="project-aws-hosting">
+                    <div class="project-inner">
+                        <div class="project-tags">
+                            <span class="tag">Cloud Architecture</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fa-solid fa-server"></i></div>
+                            <h3>Static Website Hosting</h3>
+                        </div>
+                        <p class="project-description">
+                            Configured resilient static web app deployment on AWS utilizing EC2, S3 bucket storage, and IAM user policies. Implemented secure HTTPS SSL certificate configuration and domain routing setup.
+                        </p>
+                        <div class="project-footer">
+                            <span class="tech-badge">AWS S3</span>
+                            <span class="tech-badge">EC2</span>
+                            <span class="tech-badge">IAM</span>
+                            <span class="tech-badge">SSL/HTTPS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card scroll-reveal" id="project-chess-cpp">
+                    <div class="project-inner">
+                        <div class="project-tags">
+                            <span class="tag">C++</span>
+                            <span class="tag">OOP Design</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fa-solid fa-chess"></i></div>
+                            <h3>Chess Game in C++</h3>
+                        </div>
+                        <p class="project-description">
+                            Fully functional console-based chess engine developed using object-oriented principles in C++. Features strict rules validation (castling, en passant, check/checkmate verification), and coordinate movement parsing.
+                        </p>
+                        <div class="project-footer">
+                            <span class="tech-badge">C++</span>
+                            <span class="tech-badge">OOP</span>
+                            <span class="tech-badge">Console UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card scroll-reveal" id="project-travel-guide">
+                    <div class="project-inner">
+                        <div class="project-tags">
+                            <span class="tag">Web Design</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fa-solid fa-compass"></i></div>
+                            <h3>Travel Guide Web App</h3>
+                        </div>
+                        <p class="project-description">
+                            A highly responsive tourism and destination discovery platform. Designed using modern styling tokens, custom grids, and interactive layouts for seamless exploration of historical sites and travel hotspots.
+                        </p>
+                        <div class="project-footer">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card scroll-reveal" id="project-pietta">
+                    <div class="project-inner">
+                        <div class="project-tags">
+                            <span class="tag">Full Stack</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Database</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fa-solid fa-bottle-droplet"></i></div>
+                            <h3>Pietta Perfume</h3>
+                        </div>
+                        <p class="project-description">
+                            Luxury perfume showcase application. Implemented a Flask backend coupled with SQLite for catalog inventory management, customer inquiries tracking, and dynamic pricing metrics with premium glassmorphism styling.
+                        </p>
+                        <div class="project-footer">
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">SQLite</span>
+                            <span class="tech-badge">Glassmorphism</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">04. Milestones</span>
+                <h2 class="section-title">Achievements</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="achievements-grid">
+                
+                <div class="achievement-card scroll-reveal">
+                    <div class="achievement-header">
+                        <span class="achievement-badge"><i class="fa-solid fa-award"></i></span>
+                        <h3>5 Star C++ on HackerRank</h3>
+                    </div>
+                    <p>Recognized for advanced problem solving, syntax fluency, and logic design in C++ programming language.</p>
+                </div>
+
+                <div class="achievement-card scroll-reveal">
+                    <div class="achievement-header">
+                        <span class="achievement-badge"><i class="fa-solid fa-code"></i></span>
+                        <h3>LeetCode Problem Solver</h3>
+                    </div>
+                    <p>Consistently solving algorithms, data structures, and dynamic programming challenges to sharpen technical reasoning.</p>
+                </div>
+
+                <div class="achievement-card scroll-reveal">
+                    <div class="achievement-header">
+                        <span class="achievement-badge"><i class="fa-solid fa-certificate"></i></span>
+                        <h3>DSA Certification</h3>
+                    </div>
+                    <p>Formal certification verifying mastery of Data Structures, Algorithmic Analysis, and Time Complexity optimization.</p>
+                </div>
+
+                <div class="achievement-card scroll-reveal">
+                    <div class="achievement-header">
+                        <span class="achievement-badge"><i class="fa-solid fa-cloud-arrow-up"></i></span>
+                        <h3>Cloud & DevOps Foundations</h3>
+                    </div>
+                    <p>Credentials in foundational Cloud deployments, virtual infrastructure, security, and continuous delivery loops.</p>
+                </div>
+
+                <div class="achievement-card scroll-reveal">
+                    <div class="achievement-header">
+                        <span class="achievement-badge"><i class="fa-solid fa-bullseye"></i></span>
+                        <h3>Google Digital Marketing</h3>
+                    </div>
+                    <p>Certification in Digital Marketing, SEO strategies, data-driven web analytics, and audience targeting workflows.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section id="education" class="education-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">05. Academics</span>
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Timeline Line -->
+                <div class="timeline-line"></div>
+
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker">
+                        <span class="marker-dot"></span>
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-date">2023 &ndash; 2027</div>
+                        <div class="timeline-content">
+                            <h3>B.Tech Computer Science</h3>
+                            <h4 class="timeline-sub">MIT World Peace University, Pune</h4>
+                            <p>Focusing on software development, algorithmic complexity, machine learning modeling, and cloud architecture integrations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker">
+                        <span class="marker-dot"></span>
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-date">Completed 2023</div>
+                        <div class="timeline-content">
+                            <h3>Class XII (Higher Secondary)</h3>
+                            <h4 class="timeline-sub">RPS College, Patna</h4>
+                            <p>Specialization in Science stream (Physics, Chemistry, Mathematics) with strong analytical focus.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker">
+                        <span class="marker-dot"></span>
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-date">Completed 2021</div>
+                        <div class="timeline-content">
+                            <h3>Class X (Secondary School)</h3>
+                            <h4 class="timeline-sub">St. Joseph’s High School, Patna</h4>
+                            <p>Foundation building with academic excellence in Mathematics and General Sciences.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">06. Let's Connect</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact info -->
+                <div class="contact-info-wrapper scroll-reveal">
+                    <h3>Get In Touch</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities in software development, machine learning, and cloud. Drop me an email or connect with me via social links.</p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:singhpawan45108@gmail.com" class="contact-method-card" id="contact-email-link">
+                            <span class="method-icon"><i class="fa-regular fa-envelope"></i></span>
+                            <div class="method-details">
+                                <span class="method-label">Email Me</span>
+                                <span class="method-value">singhpawan45108@gmail.com</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="social-links-container">
+                        <h4>Follow Me</h4>
+                        <div class="social-buttons">
+                            <a href="https://www.linkedin.com/in/pawan-singh-8643a3288/" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" id="contact-linkedin-btn">
+                                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                            </a>
+                            <a href="https://github.com/singhpawan45108-hub" target="_blank" rel="noopener noreferrer" class="social-btn github" id="contact-github-btn">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact form -->
+                <div class="contact-form-wrapper scroll-reveal">
+                    <form id="portfolio-contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="contact-name" name="name" required placeholder=" " class="form-control">
+                            <label for="contact-name" class="form-label">Full Name</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="contact-email" name="email" required placeholder=" " class="form-control">
+                            <label for="contact-email" class="form-label">Email Address</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="contact-subject" name="subject" required placeholder=" " class="form-control">
+                            <label for="contact-subject" class="form-label">Subject</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="contact-message" name="message" required placeholder=" " rows="5" class="form-control"></textarea>
+                            <label for="contact-message" class="form-label">Your Message</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit" id="contact-submit-btn">
+                            Send Message <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+                        
+                        <!-- Success/Error alert box -->
+                        <div class="form-feedback hidden" id="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">Pawan<span>.</span></a>
+                <p>Computer Science Student & Full Stack Developer</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">Built with ❤️ by Pawan Kumar Singh</p>
+                <p class="copyright-sub">&copy; 2026. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
